@@ -1,15 +1,1 @@
-# Test directories
-tests/
-
-# PHP specific
-vendor/
-composer.lock
-*.log
-*.tmp
-*.swp
-.DS_Store
-Thumbs.db
-
-# IDE
-.vscode/
-.idea/
+Nothing should be ignored based on the provided file changes. The only added file is RECONSTRUCTION.md, which is a markdown document and should not be ignored.
