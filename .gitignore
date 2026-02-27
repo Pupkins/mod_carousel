@@ -1,0 +1,15 @@
+# Test directories
+tests/
+
+# PHP specific
+vendor/
+composer.lock
+*.log
+*.tmp
+*.swp
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
